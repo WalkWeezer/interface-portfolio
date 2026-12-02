@@ -1,47 +1,39 @@
-# Interface Design Portfolio
+# Примеры интерфейсов
 
-A selection of interface design studies and front-end prototypes.
+## Стартовый экран
 
-## 01 — Start screen
+Макет экрана задач с боковой панелью, фильтрами и поиском.
 
-A task dashboard concept with a collapsible sidebar, category filters, search controls, and a responsive task list.
+[Открыть макет](./index.html)
 
-[Open the static prototype](./index.html)
+![Стартовый экран](./screenshots/start-screen.png)
 
-![Start screen task dashboard](./screenshots/start-screen.png)
+Список задач демонстрационный, без подключённого сервера.
 
-**Built with:** HTML, CSS, JavaScript. No build step or runtime dependencies are required.
+## Консоль шлюза EchoGrid
 
-The task list is static; task actions are not connected to a backend.
+Тёмная и светлая темы одного интерфейса:
 
-## 02 — EchoGrid gateway console
+### Тёмная тема
 
-A desktop operator-console interface designed for the EchoGrid gateway. The same screen is shown in both supported themes.
+![Консоль шлюза EchoGrid в тёмной теме](./screenshots/echogrid-dark.png)
 
-### Dark theme
+### Светлая тема
 
-![EchoGrid gateway console in dark theme](./screenshots/echogrid-dark.png)
+![Консоль шлюза EchoGrid в светлой теме](./screenshots/echogrid-light.png)
 
-### Light theme
+На снимках показан интерфейс без подключённого шлюза.
 
-![EchoGrid gateway console in light theme](./screenshots/echogrid-light.png)
+## Запуск макета
 
-The theme can be switched from the application footer. These images show the interface only; gateway hardware is not connected in the screenshots.
-
-## Local preview
-
-Open `index.html` directly, or start a local static server:
+Откройте `index.html` или запустите в папке проекта локальный сервер:
 
 ```powershell
 python -m http.server 8000
 ```
 
-Then visit <http://localhost:8000>.
+Затем откройте <http://localhost:8000>.
 
-The EchoGrid images are static portfolio previews, not a runnable copy of the Tauri application.
+## Права на материалы
 
-## Rights
-
-No reuse license is granted by this repository. Rights to each original project and asset remain with their respective owners.
-
-`fonts/Roboto.ttf` is Roboto by Google Inc. (copyright 2011 Google Inc.) and is distributed under Apache-2.0; see [`fonts/Roboto-LICENSE.txt`](./fonts/Roboto-LICENSE.txt).
+Права на исходные проекты и материалы принадлежат их правообладателям. Шрифт Roboto распространяется по лицензии Apache-2.0; текст лицензии находится в [`fonts/Roboto-LICENSE.txt`](./fonts/Roboto-LICENSE.txt).
