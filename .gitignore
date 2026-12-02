@@ -1,0 +1,6 @@
+/export/
+/test.html
+/Pics/Tasks/*.PNG
+*.pmszcfg
+Thumbs.db
+.DS_Store

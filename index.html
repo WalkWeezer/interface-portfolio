@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Стартовый экран — портфолио интерфейсов</title>
+    <link rel="stylesheet" href="styles/top_bar.css">
+</head>
+<body>
+
+<!--TOP BAR-->
+<div class="top_bar">
+    <button class="main_side_menu_btn" id="menu" onclick="changeSideBarState()">
+        <img src="Pics/Icons/side_bar_icon.png" alt="" class="icon_of_btn normal">
+        <img src="Pics/Icons/side_bar_icon_hover.png" alt="" class="icon_of_hover_btn hover">
+    </button>
+    <button class="main_side_menu_btn" id="arrow" onclick="changeSideBarState()">
+        <img src="Pics/Icons/side_bar_arrow.png" alt="" class="icon_of_btn normal">
+        <img src="Pics/Icons/side_bar_arrow_hover.png" alt="" class="icon_of_hover_btn hover">
+    </button>
+    <a href="" class="logo_wrapper"><img class="logo_img" src="Pics/Logo/logo_colored.png"></a>
+    <a href="" class="home_btn btn">
+        <div class="icon_wrapper">
+            <img src="Pics/Top_nav/home_icon.png" alt="" class="icon_of_btn normal">
+            <img src="Pics/Top_nav/home_icon_hover.png" alt="" class="icon_of_hover_btn hover">
+        </div>
+    </a>
+    <input class="search_input" type="text">
+    <a href="" class="search_btn btn">
+        <div class="icon_wrapper">
+            <img src="Pics/Top_nav/search_icon.png" alt="" class="icon_of_btn normal">
+            <img src="Pics/Top_nav/search_icon_hover.png" alt="" class="icon_of_hover_btn hover">
+        </div>
+        <p>Найти</p>
+    </a>
+</div>
+<!--SIDE BAR-->
+<div class="side_bar side_bar_hide">
+    <a href="" class="side_bar_btn">
+        <div class="icon_wrapper">
+            <img src="Pics/Icons/check-square_icon.png" alt="" class="icon_of_btn normal">
+            <img src="Pics/Icons/check-square_icon_hover.png" alt="" class="icon_of_hover_btn hover">
+        </div>
+        <div class="p_wrapper"><p class="p_light_16px_grey">Задачи</p></div>
+    </a>
+    <a href="" class="side_bar_btn">
+        <div class="icon_wrapper">
+            <img src="Pics/Icons/mail_icon.png" alt="" class="icon_of_btn normal">
+            <img src="Pics/Icons/mail_icon_hover.png" alt="" class="icon_of_hover_btn hover">
+        </div>
+        <div class="p_wrapper"><p class="p_light_16px_grey">Почта</p></div>
+    </a>
+    <a href="" class="side_bar_btn">
+        <div class="icon_wrapper">
+            <img src="Pics/Icons/docs_icon.png" alt="" class="icon_of_btn normal">
+            <img src="Pics/Icons/docs_icon_hover.png" alt="" class="icon_of_hover_btn hover">
+        </div>
+        <div class="p_wrapper"><p class="p_light_16px_grey">Документация</p></div>
+    </a>
+    <a href="" class="side_bar_btn">
+        <div class="icon_wrapper">
+            <img src="Pics/Icons/hard-drive_icon.png" alt="" class="icon_of_btn normal">
+            <img src="Pics/Icons/hard-drive_icon_hover.png" alt="" class="icon_of_hover_btn hover">
+        </div>
+        <div class="p_wrapper"><p class="p_light_16px_grey">Дистибутивы</p></div>
+    </a>
+
+        <hr class="splitter">
+
+    <a href="" class="side_bar_btn">
+        <div class="icon_wrapper">
+            <img src="Pics/Icons/favorite_icon.png" alt="" class="icon_of_btn normal">
+            <img src="Pics/Icons/favorite_icon_hover.png" alt="" class="icon_of_hover_btn hover">
+        </div>
+        <div class="p_wrapper"><p class="p_light_16px_grey">Избранное</p></div>
+    </a>
+    <a href="" class="side_bar_btn">
+        <div class="icon_wrapper">
+            <img src="Pics/Icons/base_icon.png" alt="" class="icon_of_btn normal">
+            <img src="Pics/Icons/base_icon_hover.png" alt="" class="icon_of_hover_btn hover">
+        </div>
+        <div class="p_wrapper"><p class="p_light_16px_grey">Все хранилища</p></div>
+    </a>
+
+        <hr class="splitter">
+
+    <a href="" class="side_bar_btn">
+        <div class="icon_wrapper">
+            <img src="Pics/Icons/settings_icon.png" alt="" class="icon_of_btn normal">
+            <img src="Pics/Icons/settings_icon_hover.png" alt="" class="icon_of_hover_btn hover">
+        </div>
+        <div class="p_wrapper"><p class="p_light_16px_grey">Настройки</p></div>
+    </a>
+    <a href="" class="side_bar_btn">
+        <div class="icon_wrapper">
+            <img src="Pics/Icons/info_icon.png" alt="" class="icon_of_btn normal">
+            <img src="Pics/Icons/info_icon_hover.png" alt="" class="icon_of_hover_btn hover">
+        </div>
+        <div class="p_wrapper"><p class="p_light_16px_grey">Доп. информация</p></div>
+    </a>
+</div>
+<div id="content_wrapper">
+
+    <div class="control_panel_wrapper">
+
+        <a href="" class="btn">
+            <div class="icon_wrapper">
+                <img src="Pics/Tasks/check.png" alt="" class="icon_of_btn normal">
+                <img src="Pics/Tasks/check_hover.png" alt="" class="icon_of_hover_btn hover">
+            </div>
+            <div class="p_wrapper"><p class="p_light_16px_grey">Мои задачи</p></div>
+        </a>
+
+        <a href="" class="btn">
+            <div class="icon_wrapper">
+                <img src="Pics/Icons/info_icon.png" alt="" class="icon_of_btn normal">
+                <img src="Pics/Icons/info_icon_hover.png" alt="" class="icon_of_hover_btn hover">
+            </div>
+            <div class="p_wrapper"><p class="p_light_16px_grey">Можно сделать</p></div>
+        </a>
+
+        <a href="" class="btn">
+            <div class="icon_wrapper">
+                <img src="Pics/Icons/info_icon.png" alt="" class="icon_of_btn normal">
+                <img src="Pics/Icons/info_icon_hover.png" alt="" class="icon_of_hover_btn hover">
+            </div>
+            <div class="p_wrapper"><p class="p_light_16px_grey">На паузе</p></div>
+        </a>
+
+        <a href="" class="btn">
+            <div class="icon_wrapper">
+                <img src="Pics/Icons/info_icon.png" alt="" class="icon_of_btn normal">
+                <img src="Pics/Icons/info_icon_hover.png" alt="" class="icon_of_hover_btn hover">
+            </div>
+            <div class="p_wrapper"><p class="p_light_16px_grey">Завершённые</p></div>
+        </a>
+
+    </div>
+
+
+    <div class="block_wrapper">
+
+        <div class="block_header_wrapper">
+        <p class="block_title">Задачи</p>
+
+        <div class="control_panel">
+            <a class="refresh_btn" href="./?status=active">Обновить</a>
+            <span>1-13 из 13</span>
+            <div class="page_btns" role="group">
+                <a href="" class="btn"><img src="Pics/Tasks/chevron-left.png" class="normal"><img src="Pics/Tasks/chevron-left-hover.png" alt="" class="hover"></a>
+                <a href="" class="btn"><img src="Pics/Tasks/chevron-right.png" class="normal"><img src="Pics/Tasks/chevron-right-hover.png" alt="" class="hover"></a>
+            </div>
+        </div>
+    </div>
+        <div class="block_content">
+
+                <table class="">
+                        <tr id="W.170959">
+
+                            <td class="name">
+                                    <a href="#"></a>
+                                    <img src="Pics/Tasks/file.png">
+                                    &lt;SR-009608&gt; [7801.www2.036 Передизайнить Стартовый экран в соотвествие с брэндбуком] Запланировать
+                                </a>
+                            </td>
+                            <td class="date">
+                                03.11.2022 15:45
+                            </td>
+                        </tr>
+
+                        <tr id="W.169874" class="">
+                            <td>
+                                <a href="#">
+                                    <img src="Pics/Tasks/file.png">
+                                    &lt;SR-009434&gt; [7801.www2.034 Восстановить раздел для реестра отечественного ПО] Запланировать
+                                </a>
+                            </td>
+                            <td>
+                                21.09.2022 16:32
+                            </td>
+                        </tr>
+
+                        <tr id="W.169872" class="">
+                            <td>
+                                <a href="#">
+                                    <img src="Pics/Tasks/file.png">
+                                    &lt;SR-009432&gt; [7801.www2.029 Реализовать поиск средствами БИС ] Запланировать
+                                </a>
+                            </td>
+                            <td>
+                                21.09.2022 16:32
+                            </td>
+                        </tr>
+
+                        <tr id="W.169871" class="">
+                            <td>
+                                <a href="#">
+                                    <img src="Pics/Tasks/file.png">
+                                    &lt;SR-009431&gt; [7801.www2.030 Включить номер версии сайта прямо в дистрибутив чтобы не вручную праивть после публикации] Запланировать
+                                </a>
+                            </td>
+                            <td>
+                                21.09.2022 16:32
+                            </td>
+                        </tr>
+
+                        <tr id="W.169870" class="">
+                            <td>
+                                <a href="#">
+                                    <img src="Pics/Tasks/file.png">
+                                    &lt;SR-009430&gt; [7801.www2.031 Указать на сайте что: &quot;Сайт работает на платформе БИС &quot;Програмсоюз&quot; и дать ссылку на dev.programsoyuz.ru] Запланировать
+                                </a>
+                            </td>
+                            <td>
+                                21.09.2022 16:32
+                            </td>
+                        </tr>
+
+                        <tr id="W.169826" class="">
+                            <td>
+                                <a href="#">
+                                    <img src="Pics/Tasks/file.png">
+                                    &lt;ПРЧ-000029&gt; [7801.www2.027 Станадартная верстка для рекламных листков по модулям] Выполнение поручения
+                                </a>
+                            </td>
+                            <td>
+                                20.09.2022 17:07
+                            </td>
+                        </tr>
+
+                        <tr id="W.168456" class="">
+                            <td>
+                                <a href="#">
+                                    <img src="Pics/Tasks/file.png">
+                                    &lt;ПРЧ-000159&gt; [7801.9.1А.174 обеспечить корректное отоображение сайта на мобильном] Выполнение поручения
+                                </a>
+                            </td>
+                            <td>
+                                30.07.2022 11:31
+                            </td>
+                        </tr>
+
+                        <tr id="W.166925" class="">
+                            <td>
+                                <a href="#">
+                                    <img src="Pics/Tasks/file.png">
+                                    &lt;ИЗМ-011439&gt; [При регистрации входящего записывает новый документ в Ссылку на скан-копию (подлинник) так чтоюы получались данный учета и хранения] Запланировать (рук. проекта)
+                                </a>
+                            </td>
+                            <td>
+                                14.06.2022 18:54
+                            </td>
+                        </tr>
+
+                        <tr id="W.166924" class="">
+                            <td>
+                                <a href="#">
+                                    <img src="Pics/Tasks/file.png">
+                                    &lt;ИЗМ-011438&gt; [Возможность из вложения к письму e-mail сдалать ОРД документа вида Входящее Письмо] Запланировать (рук. проекта)
+                                </a>
+                            </td>
+                            <td>
+                                14.06.2022 18:50
+                            </td>
+                        </tr>
+
+                        <tr id="W.166923" class="">
+                            <td>
+                                <a href="#">
+                                    <img src="Pics/Tasks/file.png">
+                                    &lt;ИЗМ-011437&gt; [Возможность поставить e-mail на учет как ОРД документ вида Входящее Письмо] Запланировать (рук. проекта)
+                                </a>
+                            </td>
+                            <td>
+                                14.06.2022 18:47
+                            </td>
+                        </tr>
+
+                        <tr id="W.164417" class="">
+                            <td>
+                                <a href="#">
+                                    <img src="Pics/Tasks/file.png">
+                                    &lt;ПРЧ-000027&gt; [7801.9.1Б.003 Реализация учетной записи клиента ресторана] Подготовка поручения
+                                </a>
+                            </td>
+                            <td>
+                                11.03.2022 19:10
+                            </td>
+                        </tr>
+
+                        <tr id="W.164416" class="">
+                            <td>
+                                <a href="#">
+                                    <img src="Pics/Tasks/file.png">
+                                    &lt;ПРЧ-000026&gt; [7801.9.1Б.002 Веб-доступ] Подготовка поручения
+                                </a>
+                            </td>
+                            <td>
+                                11.03.2022 19:06
+                            </td>
+                        </tr>
+
+                        <tr id="W.163155" class="">
+                            <td>
+                                <a href="#">
+                                    <img src="Pics/Tasks/file.png">
+                                    &lt;SR-008467&gt; [7801.ORGDOCS.015 Научиться пользоваться модулем ОРД в том виде как есть сейчас на 6114] Запланировать
+                                </a>
+                            </td>
+                            <td>
+                                17.01.2022 18:41
+                            </td>
+                        </tr>
+
+                </table>
+
+        </div>
+
+        <div class="block_footer_wrapper">
+
+            <div class="control_panel">
+                <a class="refresh_btn" href="./?status=active">Обновить</a>
+                <span>1-13 из 13</span>
+                <div class="page_btns" role="group">
+                    <a href="" class="btn"><img src="Pics/Tasks/chevron-left.png" class="normal"><img src="Pics/Tasks/chevron-left-hover.png" alt="" class="hover"></a>
+                    <a href="" class="btn"><img src="Pics/Tasks/chevron-right.png" class="normal"><img src="Pics/Tasks/chevron-right-hover.png" alt="" class="hover"></a>
+                </div>
+            </div>
+    </div>
+</div>
+</body>
+<script src="scr/sidebar.js"></script>
+</html>
